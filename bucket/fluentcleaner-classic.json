@@ -6,7 +6,7 @@
     "checkver": "github",
     "description": "FluentCleaner is the transparent, community-powered CCleaner alternative for Windows.",
     "extract_dir": "FluentCleaner-Classic-net48",
-    "hash": "cb811e2ad32f4bbfd636eb338765a672e9747b8588768a968de3914356b4527d",
+    "hash": "dc0151175d28ac9957c59d765bb14941c8d63517a62ca4be7cdf74ee0d165dde",
     "homepage": "https://github.com/builtbybel/FluentCleaner",
     "license": "MIT",
     "shortcuts": [
@@ -15,6 +15,6 @@
             "Fluent Cleaner Classic"
         ]
     ],
-    "url": "https://github.com/builtbybel/FluentCleaner/releases/download/26.12.26/FluentCleaner-Classic-net48.zip",
-    "version": "26.12.26"
+    "url": "https://github.com/builtbybel/FluentCleaner/releases/download/26.12.27/FluentCleaner-Classic-net48.zip",
+    "version": "26.12.27"
 }
